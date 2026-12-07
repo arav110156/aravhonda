@@ -1,0 +1,239 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ARAV HONDA</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="logo">
+            <h1>ARAV <span>HONDA</span></h1>
+            <p>Your Trusted Two Wheeler Partner</p>
+        </div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#bikes">Bikes</a>
+            <a href="#premium">Premium Bikes</a>
+            <a href="#scooters">Scooters</a>
+            <a href="#inquiry">Inquiry</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section class="home" id="home">
+        <div class="home-content">
+            <h2>Welcome to ARAV HONDA</h2>
+            <p>Explore Honda Bikes and Scooters for your daily rides.</p>
+            <a href="#bikes" class="btn">Explore Models</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2 class="heading">About Us</h2>
+        <p class="about-text">
+            Welcome to ARAV HONDA, Shivrinarayan, Chhattisgarh.
+            We provide information about Honda bikes and scooters.
+            Our aim is to help customers find a suitable two wheeler.
+            Customers can explore different models and send inquiries
+            through our website.
+        </p>
+    </section>
+
+    <!-- Honda Bikes -->
+    <section id="bikes">
+        <h2 class="heading">Honda Bikes</h2>
+
+        <div class="container">
+
+            <div class="card">
+                <img src="images/shine 100.png" alt="Honda Shine 100 DX">
+                <h3>Honda Shine 100 DX</h3>
+                <p>Comfortable bike for everyday use.</p>
+                <button onclick="showMessage('Honda Shine 100 DX')">Know More</button>
+            </div>
+
+            <div class="card">
+                <img src="images/shine125.png" alt="Honda Shine 125">
+                <h3>Honda Shine 125</h3>
+                <p>A comfortable and practical motorcycle.</p>
+                <button onclick="showMessage('Honda Shine 125')">Know More</button>
+            </div>
+
+            <div class="card">
+                <img src="images/CB125.png" alt="Honda CB125 Hornet">
+                <h3>Honda CB125 Hornet</h3>
+                <p>Sporty design and stylish looks.</p>
+                <button onclick="showMessage('Honda CB125 Hornet')">Know More</button>
+            </div>
+
+            <div class="card">
+                <img src="images/shine sp.png" alt="Honda Shine SP 125">
+                <h3>Honda Shine SP 125</h3>
+                <p>Stylish motorcycle for daily riding.</p>
+                <button onclick="showMessage('Honda Shine SP 125')">Know More</button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Premium Bikes -->
+    <section id="premium">
+        <h2 class="heading">Honda Premium Bikes</h2>
+
+        <div class="container">
+
+            <div class="card">
+                <img src="images/unicorn.png" alt="Honda Unicorn">
+                <h3>Honda Unicorn</h3>
+                <p>Comfortable and reliable motorcycle.</p>
+                <button onclick="showMessage('Honda Unicorn')">Know More</button>
+            </div>
+
+            <div class="card">
+                <img src="images/sp 160.png" alt="Honda SP 160">
+                <h3>Honda SP 160</h3>
+                <p>Sporty styling and performance.</p>
+                <button onclick="showMessage('Honda SP 160')">Know More</button>
+            </div>
+
+            <div class="card">
+                <img src="images/hornet.png" alt="Honda Hornet 2.0">
+                <h3>Honda Hornet 2.0</h3>
+                <p>A stylish and sporty motorcycle.</p>
+                <button onclick="showMessage('Honda Hornet 2.0')">Know More</button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Honda Scooters -->
+    <section id="scooters">
+        <h2 class="heading">Honda Scooters</h2>
+
+        <div class="container">
+
+            <div class="card">
+                <img src="images/activa 110'.png" alt="Honda Activa 110">
+                <h3>Honda Activa 110</h3>
+                <p>Easy and comfortable for daily rides.</p>
+                <button onclick="showMessage('Honda Activa 110')">Know More</button>
+            </div>
+
+            <div class="card">
+                <img src="images/activa 125.png" alt="Honda Activa 125">
+                <h3>Honda Activa 125</h3>
+                <p>Comfortable scooter for families.</p>
+                <button onclick="showMessage('Honda Activa 125')">Know More</button>
+            </div>
+
+            <div class="card">
+                <img src="images/dio110.png" alt="Honda Dio 110">
+                <h3>Honda Dio 110</h3>
+                <p>Modern design and sporty look.</p>
+                <button onclick="showMessage('Honda Dio 110')">Know More</button>
+            </div>
+
+            <div class="card">
+                <img src="images/dio 125.png" alt="Honda Dio 125">
+                <h3>Honda Dio 125</h3>
+                <p>Stylish scooter for everyday use.</p>
+                <button onclick="showMessage('Honda Dio 125')">Know More</button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services">
+        <h2 class="heading">Our Services</h2>
+
+        <div class="container">
+            <div class="service-card">
+                <h3>Bike Information</h3>
+                <p>Get information about Honda models.</p>
+            </div>
+
+            <div class="service-card">
+                <h3>Customer Support</h3>
+                <p>Contact us for your questions.</p>
+            </div>
+
+            <div class="service-card">
+                <h3>Customer Inquiry</h3>
+                <p>Send us your inquiry through our website.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Inquiry Form -->
+    <section id="inquiry">
+        <h2 class="heading">Customer Inquiry Form</h2>
+
+        <form id="inquiryForm">
+            <label>Your Name</label>
+            <input type="text" id="name" placeholder="Enter your name" required>
+
+            <label>Mobile Number</label>
+            <input type="tel" id="mobile" placeholder="XX" required>
+
+            <label>Select Honda Model</label>
+            <select id="model" required>
+                <option value="">Select a Model</option>
+                <option>Honda Shine 100 DX</option>
+                <option>Honda Shine 125</option>
+                <option>Honda CB125 Hornet</option>
+                <option>Honda Shine SP 125</option>
+                <option>Honda Unicorn</option>
+                <option>Honda SP 160</option>
+                <option>Honda Hornet 2.0</option>
+                <option>Honda Activa 110</option>
+                <option>Honda Activa 125</option>
+                <option>Honda Dio 110</option>
+                <option>Honda Dio 125</option>
+            </select>
+
+            <label>Your Message</label>
+            <textarea id="message" placeholder="Write your inquiry"></textarea>
+
+            <button type="submit">Submit Inquiry</button>
+
+            <p id="formMessage"></p>
+        </form>
+
+        <p class="note">
+            Note: This is a demonstration inquiry form.
+            Information is not stored or sent to the business.
+        </p>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2 class="heading">Contact Us</h2>
+
+        <div class="contact-box">
+            <p><strong>Business Name:</strong> ARAV HONDA</p>
+            <p><strong>Location:</strong> Shivrinarayan, Chhattisgarh</p>
+            <p><strong>Mobile Number:</strong> XX</p>
+            <p><strong>Email:</strong> XX</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <h3>ARAV HONDA</h3>
+        <p>Thank you for visiting our website.</p>
+        <p>© 2026 ARAV HONDA. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
